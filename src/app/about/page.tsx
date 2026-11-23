@@ -50,13 +50,13 @@ export default function AboutPage() {
               <div className="space-y-5 text-white/60 text-lg leading-relaxed">
                 <p>
                   Neil Goldman is a building science consultant with more than 15 years of experience bridging
-                  design and construction. He founded LES NRG, a Philadelphia firm focused on Phius verification,
-                  HERS ratings, and building diagnostics, and he has been verifying Phius projects since 2017.
+                  design and construction. He founded LES NRG, a Philadelphia firm focused on building verification,
+                  energy rating, and diagnostics, and he has been verifying Phius projects since 2017.
                 </p>
                 <p>
-                  Neil has consulted on building details at a design firm and led construction in the field, on
-                  projects ranging from affordable housing to high-end homes. LES NRG has since grown its work to
-                  include commercial buildings.
+                  Neil has worked from many sides of the industry, consulting on building details at an architecture
+                  firm and leading construction in the field on projects ranging from affordable housing to high-end
+                  homes. LES NRG has since grown its work to include commercial buildings.
                 </p>
                 <p>
                   LES NRG believes every occupant deserves a building that is healthy, comfortable, and affordable
