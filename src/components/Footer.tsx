@@ -20,6 +20,7 @@ const footerColumns = [
     links: [
       { href: "/why-it-matters", label: "Why It Matters" },
       { href: "/about", label: "About" },
+      { href: "/blog", label: "Blog" },
       { href: "/contact", label: "Contact" },
     ],
   },

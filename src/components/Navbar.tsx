@@ -37,6 +37,7 @@ const navLinks = [
   { href: "/why-it-matters", label: "Why It Matters" },
   { href: "/about", label: "About" },
   { href: "/fan-club", label: "Partners" },
+  { href: "/blog", label: "Blog" },
   { href: "/thegame", label: "The Game" },
 ];
 
